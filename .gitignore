@@ -1,1 +1,3 @@
-/SistemaIoT/.gitignore
+.gitignore
+SmartPlant.code-workspace
+
