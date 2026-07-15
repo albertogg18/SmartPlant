@@ -1,9 +1,10 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom'
 import { CssBaseline, ThemeProvider, createTheme } from '@mui/material'
-import { Historial } from './pages/Historial/Historial'
+
+import { History } from './pages/History/History'
 import { Layout } from './components/Layout/Layout'
-import { Graficas } from './pages/Graficas/Graficas'
-import { Riego } from './pages/Riego/Riego'
+import { Charts } from './pages/Charts/Charts'
+import { Watering } from './pages/Watering/Watering'
 
 const theme = createTheme({
   palette: {
@@ -39,10 +40,10 @@ const App = () => {
       <Router>
         <Routes>
           <Route element={<Layout />}>
-            <Route path="/" element={<Navigate to="/historial" replace />} />
-            <Route path="/historial" element={<Historial />} />
-            <Route path="/graficas" element={<Graficas />} />
-            <Route path="/riego" element={<Riego />} />
+            <Route path="/" element={<Navigate to="/history" replace />} />
+            <Route path="/history" element={<History />} />
+            <Route path="/charts" element={<Charts />} />
+            <Route path="/watering" element={<Watering />} />
           </Route>
         </Routes>
       </Router>
