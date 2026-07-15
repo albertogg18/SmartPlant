@@ -1,0 +1,6 @@
+.pio
+.vscode/
+wokwi.toml
+diagram.json
+src/main.cpp
+src/capturas.cpp
