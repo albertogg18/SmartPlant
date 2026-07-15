@@ -15,9 +15,9 @@ export const Layout = () => {
   const navigate = useNavigate()
 
   const menuItems = [
-    { text: 'Historial', icon: <TableChartIcon />, path: '/historial' },
-    { text: 'Gráficas', icon: <BarChartIcon />, path: '/graficas' },
-    { text: 'Control de Riego', icon: <WaterDropIcon />, path: '/riego' },
+    { text: 'Historial', icon: <TableChartIcon />, path: '/history' },
+    { text: 'Gráficas', icon: <BarChartIcon />, path: '/charts' },
+    { text: 'Control de Riego', icon: <WaterDropIcon />, path: '/watering' },
   ]
 
   return (
