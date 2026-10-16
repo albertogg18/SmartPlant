@@ -25,33 +25,6 @@ Para el montaje físico del sistema, se han empleado los siguientes componentes 
 * **Sensor de Clima:** DHT22 (Temperatura y Humedad del aire)
 * **Sensor de Suelo:** Soil Moisture Sensor Hygrometer Module V1.2 (Capacitivo)
 * **Sensor de Luz:** Módulo LDR (Fotorresistencia)
-* **Control y Actuadores:** Módulo Relé 5V y Mini Bomba Sumergible de Agua DC 3V# SmartPlant 🌱
-
-Sistema IoT integral para la monitorización y riego automatizado de plantas domésticas.
-
-## 📌 Características Principales
-* 📡 **Telemetría en tiempo real:** Monitorización constante de humedad (suelo y aire), temperatura y luminosidad.
-* 💧 **Modos de Riego Flexibles:** Control manual, automático mediante reglas lógicas (umbrales definidos) o a través de Inteligencia Artificial (Google Gemini).
-* 🛡️ **Seguridad Integrada:** Sistema anti-ahogos para proteger la salud de la planta evitando el exceso de riego.
-* 💻 **Dashboard Web:** Interfaz gráfica intuitiva con historial completo, análisis mediante gráficas y panel de control.
-
-## 📂 Estructura del Proyecto
-El repositorio está dividido en tres módulos principales y autónomos:
-* `/frontend`: Aplicación web interactiva.
-* `/backend`: Servidor API REST y base de datos.
-* `/iot`: Código fuente para el microcontrolador.
-
-## 🛠️ Stack Tecnológico
-* **Frontend:** React, TypeScript, Tailwind CSS, Material-UI.
-* **Backend:** Node.js, Express, TypeScript, MongoDB, API de Gemini.
-* **IoT (Firmware):** C++, Plataforma Arduino.
-
-## 🔌 Hardware Utilizado
-Para el montaje físico del sistema, se han empleado los siguientes componentes electrónicos:
-* **Microcontrolador:** ESP32 DevKit V1
-* **Sensor de Clima:** DHT22 (Temperatura y Humedad del aire)
-* **Sensor de Suelo:** Soil Moisture Sensor Hygrometer Module V1.2 (Capacitivo)
-* **Sensor de Luz:** Módulo LDR (Fotorresistencia)
 * **Control y Actuadores:** Módulo Relé 5V y Mini Bomba Sumergible de Agua DC 3V
 
 ## 📋 Requisitos Previos
