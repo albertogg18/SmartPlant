@@ -1,0 +1,39 @@
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: smartplant_db
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    restart: unless-stopped
+
+  backend-api:
+    build: 
+      context: ./backend
+    container_name: smartplant_backend
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./backend/.env
+    environment:
+      - PORT=3000
+      - MONGODB_URI=mongodb://mongodb:27017/smartplant
+    depends_on:
+      - mongodb
+    restart: unless-stopped
+
+  frontend-web:
+    build: 
+      context: ./frontend
+      args:
+        - VITE_API_URL=http://localhost:3000/api
+    container_name: smartplant_frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend-api
+    restart: unless-stopped
+
+volumes:
+  mongo_data:

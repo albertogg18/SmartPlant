@@ -1,6 +1,6 @@
 import { SystemConfig, SystemStateResponse } from '../model/systemConfig'
 
-const API_URL = 'https://backend-tfg-mvvy.onrender.com/api/watering'
+const API_URL = import.meta.env.VITE_API_URL + '/watering'
 
 export const activateManualWatering = async (): Promise<boolean> => {
   try {

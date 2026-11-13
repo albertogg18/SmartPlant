@@ -1,6 +1,6 @@
 import { SensorReading } from '../model/sensorReading'
 
-const API_URL = 'https://backend-tfg-mvvy.onrender.com/api/sensors'
+const API_URL = import.meta.env.VITE_API_URL + '/sensors'
 
 export const getReadingHistory = async (): Promise<SensorReading[]> => {
   const response = await fetch(`${API_URL}/history`)
